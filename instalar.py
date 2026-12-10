@@ -17,7 +17,7 @@ from kaypak import Pak
 from kaycomp import compress_file
 from pak_repack import repack_pak
 
-EXPECTED_SHA256 = "386e2349df1a5562a7ac82b6812bfcfc26fa761e120260909cec4305b02780d2"
+EXPECTED_SHA256 = "ec91825f2f962d402ebf0df5203450de50e592882a355eff0f7e46aefa671825"
 GAME_REL = os.path.join("Legend of Kay Anniversary", "313810", "313810_0.pak")
 
 
@@ -40,7 +40,8 @@ def find_pak(explicit):
             roots.append(drive + ":\\Steam\\steamapps\\common")
     else:
         for base in (".steam/steam", ".local/share/Steam",
-                     ".var/app/com.valvesoftware.Steam/.steam/steam"):
+                     ".var/app/com.valvesoftware.Steam/.steam/steam",
+                     "Library/Application Support/Steam"):
             roots.append(os.path.join(home, base, "steamapps", "common"))
     for root in roots:
         candidate = os.path.join(root, GAME_REL)

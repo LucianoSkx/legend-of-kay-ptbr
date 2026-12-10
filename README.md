@@ -58,6 +58,9 @@ O instalador procura o jogo nas pastas padrão da Steam (Windows, Linux e macOS)
 
 ```bash
 python instalar.py --pak "C:\Program Files (x86)\Steam\steamapps\common\Legend of Kay Anniversary\313810\313810_0.pak"
+
+# Linux (ajuste o começo do caminho se sua Steam for ~/.steam/steam):
+python3 instalar.py --pak "$HOME/.local/share/Steam/steamapps/common/Legend of Kay Anniversary/313810/313810_0.pak"
 ```
 
 No fim, o instalador valida o resultado (os demais arquivos do jogo ficam byte a byte intactos) e mostra o `sha256` do pak traduzido. Aí é só abrir o jogo.

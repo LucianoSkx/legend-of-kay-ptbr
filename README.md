@@ -67,15 +67,15 @@ No fim, o instalador valida o resultado (os demais arquivos do jogo ficam byte a
 
 ## Configuração de idiomas
 
-O jogo separa **Idioma do Texto** (legendas e menus) de **Idioma Falado** (dublagem), com rótulos próprios para cada coluna. A tradução ocupa o primeiro slot do *Texto*:
+O jogo separa **Idioma do Texto** (legendas e menus) de **Idioma Falado** (dublagem). A aba de idiomas fica no padrão original e a tradução ocupa os arquivos do primeiro slot (**english**):
 
 | Opção | Deixe em | Resultado |
 |---|---|---|
-| Idioma do Texto | **português** (1ª opção) | Textos e legendas em português |
+| Idioma do Texto | **english** (1ª opção) | Textos e legendas em português |
 | Idioma Falado | **english** (1ª opção) | Voz em inglês |
 
-- Se escolher outro idioma em *Texto*, os textos voltam àquele idioma (a tradução só existe nos arquivos do slot português).
-- Não há dublagem em português. As demais opções de fala (français, español, deutsch, italiano) e de texto permanecem como no jogo original.
+- Se escolher outro idioma em *Texto*, os textos voltam àquele idioma (a tradução só existe nos arquivos em inglês).
+- Não há dublagem em português. As demais opções de fala e de texto permanecem como no jogo original.
 
 ## Como desfazer (voltar ao original)
 
@@ -113,7 +113,7 @@ Isso restaura o backup feito na instalação (`313810_0.pak.original`, ao lado d
 - As legendas dos vídeos ficam num pool de strings do `global_bundle.lokr` (`VideoSubtitlePool`). Cada fala foi substituída em pt-BR **no mesmo tamanho em bytes** da fala em inglês, só trocando os bytes do pool — offsets e índices intactos.
 - O pak de vídeos (`videos_0.pak`, ASF/WMV com 5 trilhas de áudio) **não** é modificado.
 - Validação: após aplicar, o instalador confere que todos os arquivos não traduzidos estão byte a byte iguais e que os traduzidos descompactam para o conteúdo esperado.
-- Versão testada: build atual da Steam (dez/2026). `sha256` do `313810_0.pak` traduzido (v1.0): `ec91825f2f962d402ebf0df5203450de50e592882a355eff0f7e46aefa671825`.
+- Versão testada: build atual da Steam (dez/2026). `sha256` do `313810_0.pak` traduzido (v1.0): `0c5032aecb93a7c9609fc1522c6940b4853a0fdc875dddb89a439bb8dfd6e681`.
 
 ## Créditos e aviso legal
 

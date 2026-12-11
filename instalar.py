@@ -17,7 +17,7 @@ from kaypak import Pak
 from kaycomp import compress_file
 from pak_repack import repack_pak
 
-EXPECTED_SHA256 = "ec91825f2f962d402ebf0df5203450de50e592882a355eff0f7e46aefa671825"
+EXPECTED_SHA256 = "0c5032aecb93a7c9609fc1522c6940b4853a0fdc875dddb89a439bb8dfd6e681"
 GAME_REL = os.path.join("Legend of Kay Anniversary", "313810", "313810_0.pak")
 
 
